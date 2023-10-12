@@ -1,5 +1,5 @@
 1. Create a new IAM Role for "SQS"
-	arn:aws:iam::890756660068:role/SQSMessenger
+	arn:aws:iam::<account>:role/SQSMessenger
 2. Created a new SQS Queue and assign the role for "send" and "receive" messages.
 3. Created a new EC2 instance for "sender"
 4. Install the JDK
